@@ -5,7 +5,7 @@ export async function handleFormSubmit(data: {
 }) {
 
   await new Promise(res => { setTimeout(res, 500)})
-  const url = process.env.NEXT_PUBLIC_RECEIVER_URL_REMOTE
+  const url = process.env.RECEIVER_URL_REMOTE
 
   if(!url) {
     throw Error('No receiver url provided')
